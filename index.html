@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | E-Taxi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html" class="brand" aria-label="E-Taxi home"><img src="assets/images/etaxi-logo.svg" alt="E-Taxi logo"></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a href="booking.html">Book a Ride</a>
+    <a href="trips.html">My Trips</a>
+    <a href="login.html" id="loginLink">Login</a>
+    <a href="register.html" class="nav-register" id="registerLink">Register</a>
+  </nav>
+</header>
+<main id="app">
+<section class="hero">
+  <h1>Your Ride, <span class="highlight">Just a Click Away</span></h1>
+  <p>Book a safe, reliable and affordable taxi anytime, anywhere in India. Travel comfortably with transparent fares and easy booking.</p>
+  <a class="btn" href="booking.html">Book Your Ride</a>
+</section>
+<section class="section">
+  <div class="section-head"><h2>Choose Your Ride</h2><p>Comfortable rides for every journey.</p></div>
+  <div class="grid">
+    <article class="fare-card"><h3>Mini</h3><p>Affordable rides for everyday travel.</p><div class="price">₹40 <small>base fare</small></div><small>₹11 per km</small><p><a class="btn btn-dark" href="booking.html?cab=Mini">Book Mini</a></p></article>
+    <article class="fare-card"><h3>Sedan</h3><p>Extra comfort for city trips.</p><div class="price">₹50 <small>base fare</small></div><small>₹14 per km</small><p><a class="btn btn-dark" href="booking.html?cab=Sedan">Book Sedan</a></p></article>
+    <article class="fare-card"><h3>SUV</h3><p>More space for family and luggage.</p><div class="price">₹70 <small>base fare</small></div><small>₹19 per km</small><p><a class="btn btn-dark" href="booking.html?cab=SUV">Book SUV</a></p></article>
+  </div>
+</section>
+<section class="section">
+  <div class="section-head"><h2>How It Works</h2><p>Booking a ride is simple.</p></div>
+  <div class="steps">
+    <article class="step"><div class="number">1</div><h3>Enter Your Route</h3><p>Choose pickup and drop locations.</p></article>
+    <article class="step"><div class="number">2</div><h3>Choose Your Ride</h3><p>Select a vehicle and calculate your fare.</p></article>
+    <article class="step"><div class="number">3</div><h3>Confirm Booking</h3><p>Confirm your ride and view the trip details.</p></article>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2><img src="assets/images/etaxi-logo.svg" alt="E-Taxi logo"></h2>
+      <p>Your ride, made simple.</p>
+      <p class="brand-description">Travel smarter with E-Taxi. Book comfortable rides with transparent fares and a simple booking experience.</p>
+    </div>
+    <div class="footer-column"><h3>Explore</h3><a href="index.html">Home</a><a href="booking.html">Book a Ride</a><a href="trips.html">My Trips</a></div>
+    <div class="footer-column"><h3>Account</h3><a href="login.html">Login</a><a href="register.html">Register</a></div>
+    <div class="footer-column"><h3>Our Services</h3><a href="booking.html">Mini</a><a href="booking.html">Sedan</a><a href="booking.html">SUV</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 E-Taxi. All rights reserved.</p><p>Made for comfortable journeys.</p></div>
+</footer>
+<script src="js/common.js"></script>
+
+</body>
+</html>

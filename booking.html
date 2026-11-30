@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Ride | E-Taxi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html" class="brand" aria-label="E-Taxi home"><img src="assets/images/etaxi-logo.svg" alt="E-Taxi logo"></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a href="booking.html">Book a Ride</a>
+    <a href="trips.html">My Trips</a>
+    <a href="login.html" id="loginLink">Login</a>
+    <a href="register.html" class="nav-register" id="registerLink">Register</a>
+  </nav>
+</header>
+<main id="app">
+<section class="section-head"><h1>Book Your Ride</h1><p>Enter your journey details to calculate your estimated fare.</p></section>
+<section id="accountReminder" class="account-reminder"><div class="reminder-icon">👤</div><div class="reminder-copy"><strong>Create an account for a better ride experience</strong><p>Save your details and track your trips. <b>Account is optional — you can book without registering.</b></p></div><div class="reminder-actions"><a class="btn btn-small" href="register.html">Create Account</a><a class="btn btn-secondary btn-small" href="login.html">Login</a><button type="button" class="reminder-dismiss" id="dismissReminder" aria-label="Dismiss reminder">×</button></div></section>
+<div class="booking-layout">
+  <section class="card booking-form">
+    <div id="message"></div>
+    <form id="bookingForm">
+      <div class="field location-field"><label for="pickup">Pickup Location</label><input id="pickup" type="text" autocomplete="off" placeholder="Detecting your current location…" required><button type="button" class="btn btn-secondary btn-small" id="useCurrentLocation" style="margin-top:8px">📍 Use My Current Location</button><div class="location-suggestions" id="pickupSuggestions"></div><small class="field-help">Your GPS location can fill this automatically. Or search any city, town, street or landmark in India.</small></div>
+      <div class="field location-field"><label for="drop">Drop Location</label><input id="drop" type="text" autocomplete="off" placeholder="Choose pickup first, then search nearby drop locations" required disabled><div class="location-suggestions" id="dropSuggestions"></div><small class="field-help" id="dropHelp">Select pickup location to find drop points nearby.</small></div>
+      <div class="field"><label for="cab">Vehicle Type</label><select id="cab" required><option value="Bike">Bike</option><option value="Women Captain">Bike – Women Captain</option><option value="Scooty">Scooty</option><option value="Auto">Auto</option><option value="Mini">Mini</option><option value="Sedan">Sedan</option></select></div><div class="field" id="fuelField"><label for="fuel">Fuel Type</label><select id="fuel" required><option value="Petrol">Petrol</option><option value="Diesel">Diesel</option><option value="CNG">CNG</option><option value="EV">Electric (EV)</option></select><small class="field-help">Car fare rates vary by fuel type.</small></div>
+      <div class="field"><label for="distance">Estimated Road Distance (km)</label><input id="distance" type="number" min="1" step="0.01" placeholder="Distance will calculate automatically" required readonly></div><div id="routeMap" class="route-map" aria-label="Route map" style="display:none"></div><div id="routeStatus" class="route-status" role="status"></div>
+      <div class="field"><label for="dateTime">Pickup Date & Time</label><input id="dateTime" type="datetime-local" required></div>
+      <button class="btn btn-full" type="submit">Calculate Fare</button>
+    </form>
+  </section>
+  <aside class="booking-summary" id="estimateBox">
+    <div class="fare-estimate"><h3>Fare Estimate</h3><p>Complete your journey details and select Calculate Fare to view your estimate.</p></div>
+  </aside>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2><img src="assets/images/etaxi-logo.svg" alt="E-Taxi logo"></h2>
+      <p>Your ride, made simple.</p>
+      <p class="brand-description">Travel smarter with E-Taxi. Book comfortable rides with transparent fares and a simple booking experience.</p>
+    </div>
+    <div class="footer-column"><h3>Explore</h3><a href="index.html">Home</a><a href="booking.html">Book a Ride</a><a href="trips.html">My Trips</a></div>
+    <div class="footer-column"><h3>Account</h3><a href="login.html">Login</a><a href="register.html">Register</a></div>
+    <div class="footer-column"><h3>Our Services</h3><a href="booking.html">Mini</a><a href="booking.html">Sedan</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 E-Taxi. All rights reserved.</p><p>Made for comfortable journeys.</p></div>
+</footer>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/common.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>
